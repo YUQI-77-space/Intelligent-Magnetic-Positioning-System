@@ -1,0 +1,12 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/">
+        <file>styles/main_style.qss</file>
+        <file>shaders/basic.vert</file>
+        <file>shaders/basic.frag</file>
+        <file>shaders/phong.vert</file>
+        <file>shaders/phong.frag</file>
+        <file>shaders/wireframe.vert</file>
+        <file>shaders/wireframe.frag</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,59 @@
+# 可执行文件和动态链接库
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Qt相关
+*.pro.user
+*.pro.user.*
+.qmake.stash
+*.qm
+.DS_Store
+Thumbs.db
+
+# 编译输出
+*.o
+*.obj
+*.ilk
+*.pdb
+*.idb
+*.lib
+*.exp
+moc_*.cpp
+moc_*.h
+qrc_*.cpp
+ui_*.h
+*.autosave
+
+# 目录
+build/
+debug/
+release/
+bin/
+obj/
+.vs/
+.vscode/
+.idea/
+
+# Windows系统文件
+desktop.ini
+*.lnk
+
+# 项目配置文件（如需要可以移除）
+CMakeLists.txt.user
+*.user
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+*~
+
+# 备份文件
+*.bak
+*.swp
+*.swo
+
